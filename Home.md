@@ -1,4 +1,13 @@
 Welcome to the Manufacturing wiki!
 
 Formato:
-id, description, value
+
+Machine {
+    id: Int
+    description: String
+    vibration: Double
+}
+
+
+
+
